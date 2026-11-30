@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1570856490654904320",
+    "conversation_id": "2125163729784615085",
+    "created_at": "2026-11-24T15:38:16.000Z",
+    "display_text_range": [
+      8,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T16:38:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125252668373528926"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "155592324",
+          "start": 0,
+          "username": "kmrmz5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125252668373528926",
+    "in_reply_to_user_id": "155592324",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125163729784615085",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kmrmz5 あぁかっこいいね"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4000,
+        "media_key": "3_2125163719261065216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4ZJKAakAAnRab.jpg",
+        "width": 3000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1570856490654904320",
+        "conversation_id": "2125163729784615085",
+        "created_at": "2026-11-24T15:38:16.000Z",
+        "display_text_range": [
+          8,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T16:38:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125252668373528926"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "155592324",
+              "start": 0,
+              "username": "kmrmz5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125252668373528926",
+        "in_reply_to_user_id": "155592324",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125163729784615085",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kmrmz5 あぁかっこいいね"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125163719261065216"
+          ]
+        },
+        "author_id": "155592324",
+        "conversation_id": "2125163729784615085",
+        "created_at": "2026-11-24T09:44:51.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T10:44:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125163729784615085"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qBijOHSvAc",
+              "end": 74,
+              "expanded_url": "https://x.com/kmrmz5/status/2125163729784615085/photo/1",
+              "media_key": "3_2125163719261065216",
+              "start": 51,
+              "url": "https://t.co/qBijOHSvAc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125163729784615085",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125163719261065216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 96,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "へへへ…自分への誕生日プレゼントが届きましたよ。\nクレイジーピッグのペストスカルリングでございます。 https://t.co/qBijOHSvAc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-16T19:26:04.000Z",
+        "description": "這裡是黑貓的日記本📓CHINESE TATTOO ARTIST𖤐 為自己寫字的人𖤐 日本語まだまだ勉強中 𖤐 Learning basic English",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/du7lucky?igsh=…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/du7lucky?igsh=MWFrZHhnb2pjMjRq&utm_source=qr",
+                "start": 0,
+                "url": "https://t.co/khAu6pPqpL"
+              }
+            ]
+          }
+        },
+        "id": "1570856490654904320",
+        "is_identity_verified": false,
+        "location": "黒猫様の古城",
+        "most_recent_tweet_id": "2125252668373528926",
+        "name": "尸貓",
+        "pinned_tweet_id": "1762536671650930689",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1570856490654904320/1720794932",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1866845366424903680/KU_TVQzk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9732,
+          "following_count": 289,
+          "like_count": 10207,
+          "listed_count": 21,
+          "media_count": 799,
+          "tweet_count": 2781
+        },
+        "url": "https://t.co/khAu6pPqpL",
+        "username": "4berrycat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-06-14T15:21:30.000Z",
+        "description": "任天堂とシルバーアクセサリーとタトゥーとテクノとメタルとヨシジマシウさんとオカルト全般が大好きです。",
+        "id": "155592324",
+        "is_identity_verified": false,
+        "location": "帝都",
+        "most_recent_tweet_id": "2125225587333632372",
+        "name": "石井さん",
+        "pinned_tweet_id": "1738428577903993188",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/155592324/1726481857",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087343848855162880/FORafmj1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 75,
+          "following_count": 205,
+          "like_count": 4837,
+          "listed_count": 4,
+          "media_count": 359,
+          "tweet_count": 8639
+        },
+        "url": "",
+        "username": "kmrmz5",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

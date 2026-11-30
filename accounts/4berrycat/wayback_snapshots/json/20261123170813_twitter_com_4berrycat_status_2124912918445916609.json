@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1570856490654904320",
+    "conversation_id": "2124869276763103300",
+    "created_at": "2026-11-23T17:08:13.000Z",
+    "display_text_range": [
+      8,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T18:08:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124912918445916609"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "155592324",
+          "start": 0,
+          "username": "kmrmz5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124912918445916609",
+    "in_reply_to_user_id": "155592324",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124881448712986919",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kmrmz5 ふむ……それはちょっと考えてみてもいいですね🖤\nでも、我が家のサタン様と喧嘩にならないようにしないとね……"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1570856490654904320",
+        "conversation_id": "2124869276763103300",
+        "created_at": "2026-11-23T17:08:13.000Z",
+        "display_text_range": [
+          8,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T18:08:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124912918445916609"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "155592324",
+              "start": 0,
+              "username": "kmrmz5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124912918445916609",
+        "in_reply_to_user_id": "155592324",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124881448712986919",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kmrmz5 ふむ……それはちょっと考えてみてもいいですね🖤\nでも、我が家のサタン様と喧嘩にならないようにしないとね……"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "155592324",
+        "conversation_id": "2124869276763103300",
+        "created_at": "2026-11-23T15:03:10.000Z",
+        "display_text_range": [
+          11,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T16:03:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124881448712986919"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1570856490654904320",
+              "start": 0,
+              "username": "4berrycat"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124881448712986919",
+        "in_reply_to_user_id": "1570856490654904320",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 18,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124869276763103300",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@4berrycat グルメには詳しくないですが、タイにはクマントーンやルッククロックといった呪物が沢山ありますッ\nお土産に呪物を1ついかがですか？笑"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-16T19:26:04.000Z",
+        "description": "這裡是黑貓的日記本📓CHINESE TATTOO ARTIST𖤐 為自己寫字的人𖤐 日本語まだまだ勉強中 𖤐 Learning basic English",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/du7lucky?igsh=…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/du7lucky?igsh=MWFrZHhnb2pjMjRq&utm_source=qr",
+                "start": 0,
+                "url": "https://t.co/khAu6pPqpL"
+              }
+            ]
+          }
+        },
+        "id": "1570856490654904320",
+        "is_identity_verified": false,
+        "location": "黒猫様の古城",
+        "most_recent_tweet_id": "2124912918445916609",
+        "name": "尸貓",
+        "pinned_tweet_id": "1762536671650930689",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1570856490654904320/1720794932",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1866845366424903680/KU_TVQzk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9265,
+          "following_count": 289,
+          "like_count": 10196,
+          "listed_count": 21,
+          "media_count": 798,
+          "tweet_count": 2779
+        },
+        "url": "https://t.co/khAu6pPqpL",
+        "username": "4berrycat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-06-14T15:21:30.000Z",
+        "description": "任天堂とシルバーアクセサリーとタトゥーとテクノとメタルとヨシジマシウさんとオカルト全般が大好きです。",
+        "id": "155592324",
+        "is_identity_verified": false,
+        "location": "帝都",
+        "most_recent_tweet_id": "2124881448712986919",
+        "name": "石井さん",
+        "pinned_tweet_id": "1738428577903993188",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/155592324/1726481857",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087343848855162880/FORafmj1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 75,
+          "following_count": 205,
+          "like_count": 4827,
+          "listed_count": 4,
+          "media_count": 358,
+          "tweet_count": 8633
+        },
+        "url": "",
+        "username": "kmrmz5",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

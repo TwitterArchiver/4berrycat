@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126360170804715520"
+      ]
+    },
+    "author_id": "1570856490654904320",
+    "conversation_id": "2126360178924949894",
+    "created_at": "2026-11-27T16:59:07.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T17:59:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126360178924949894"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/BxKHqBWwS9",
+          "end": 27,
+          "expanded_url": "https://x.com/4berrycat/status/2126360178924949894/photo/1",
+          "media_key": "3_2126360170804715520",
+          "start": 4,
+          "url": "https://t.co/BxKHqBWwS9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126360178924949894",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2126360170804715520"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "^_^ https://t.co/BxKHqBWwS9"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2126360170804715520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYJZTzVaoAAzPZM.jpg",
+        "width": 1366
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126360170804715520"
+          ]
+        },
+        "author_id": "1570856490654904320",
+        "conversation_id": "2126360178924949894",
+        "created_at": "2026-11-27T16:59:07.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T17:59:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126360178924949894"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BxKHqBWwS9",
+              "end": 27,
+              "expanded_url": "https://x.com/4berrycat/status/2126360178924949894/photo/1",
+              "media_key": "3_2126360170804715520",
+              "start": 4,
+              "url": "https://t.co/BxKHqBWwS9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126360178924949894",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2126360170804715520"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "^_^ https://t.co/BxKHqBWwS9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-16T19:26:04.000Z",
+        "description": "ここは黒猫の日記帳📓TATTOO ARTIST𖤐",
+        "id": "1570856490654904320",
+        "is_identity_verified": false,
+        "location": "黒猫様の古城",
+        "most_recent_tweet_id": "2126360178924949894",
+        "name": "尸貓",
+        "pinned_tweet_id": "1762536671650930689",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1570856490654904320/1720794932",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1866845366424903680/KU_TVQzk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9804,
+          "following_count": 291,
+          "like_count": 10249,
+          "listed_count": 21,
+          "media_count": 802,
+          "tweet_count": 2786
+        },
+        "url": "",
+        "username": "4berrycat",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

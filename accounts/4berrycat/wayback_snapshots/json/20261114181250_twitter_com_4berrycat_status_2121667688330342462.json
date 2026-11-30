@@ -1,0 +1,1462 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121219281316954112",
+        "3_2121219281329504256",
+        "3_2121219281392484353",
+        "3_2121219281388216320",
+        "3_2121219281392402432",
+        "3_2121219281396674560",
+        "3_2121219281375604736",
+        "3_2121219281371422720",
+        "3_2121219281392418817",
+        "3_2121219281417650176",
+        "3_2121219281396580352",
+        "3_2121219282378047488",
+        "3_2121219281396662272",
+        "3_2121219281396613120",
+        "3_2121219281396617216",
+        "3_2121219281379880960",
+        "3_2121219281409183744",
+        "3_2121219281434394625",
+        "3_2121219281384054784",
+        "3_2121219281379868672"
+      ],
+      "media_source_tweet_id": [
+        "2121219294512210296",
+        "2121219294512210296",
+        "2121219294512210296",
+        "2121219294512210296",
+        "2121219294512210296",
+        "2121219294512210296",
+        "2121219294512210296",
+        "2121219294512210296",
+        "2121219294512210296",
+        "2121219294512210296",
+        "2121219294512210296",
+        "2121219294512210296",
+        "2121219294512210296",
+        "2121219294512210296",
+        "2121219294512210296",
+        "2121219294512210296",
+        "2121219294512210296",
+        "2121219294512210296",
+        "2121219294512210296",
+        "2121219294512210296"
+      ]
+    },
+    "author_id": "1570856490654904320",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1247236287485997056",
+          "name": "Vocaloid"
+        }
+      },
+      {
+        "domain": {
+          "description": "A category for a musical style, like Pop, Rock, or Rap",
+          "id": "55",
+          "name": "Music Genre"
+        },
+        "entity": {
+          "description": "Anime/Game ",
+          "id": "1138508942156345344",
+          "name": "Anime & game music"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "id": "1297951101136732160",
+          "name": "Animation & comics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Music and radio",
+          "id": "847524658970636288",
+          "name": "Music"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Anime/Game ",
+          "id": "1138508942156345344",
+          "name": "Anime & game music"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1247236287485997056",
+          "name": "Vocaloid"
+        }
+      }
+    ],
+    "conversation_id": "2121667688330342462",
+    "created_at": "2026-11-14T18:12:50.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T19:12:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121667688330342462"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1509674004806012928",
+          "start": 3,
+          "username": "sube_ill"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/M27EUoL8jI",
+          "end": 45,
+          "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/1",
+          "media_key": "3_2121219281316954112",
+          "start": 22,
+          "url": "https://t.co/M27EUoL8jI"
+        },
+        {
+          "display_url": "pic.x.com/M27EUoL8jI",
+          "end": 45,
+          "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/2",
+          "media_key": "3_2121219281329504256",
+          "start": 22,
+          "url": "https://t.co/M27EUoL8jI"
+        },
+        {
+          "display_url": "pic.x.com/M27EUoL8jI",
+          "end": 45,
+          "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/3",
+          "media_key": "3_2121219281392484353",
+          "start": 22,
+          "url": "https://t.co/M27EUoL8jI"
+        },
+        {
+          "display_url": "pic.x.com/M27EUoL8jI",
+          "end": 45,
+          "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/4",
+          "media_key": "3_2121219281388216320",
+          "start": 22,
+          "url": "https://t.co/M27EUoL8jI"
+        },
+        {
+          "display_url": "pic.x.com/M27EUoL8jI",
+          "end": 45,
+          "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/5",
+          "media_key": "3_2121219281392402432",
+          "start": 22,
+          "url": "https://t.co/M27EUoL8jI"
+        },
+        {
+          "display_url": "pic.x.com/M27EUoL8jI",
+          "end": 45,
+          "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/6",
+          "media_key": "3_2121219281396674560",
+          "start": 22,
+          "url": "https://t.co/M27EUoL8jI"
+        },
+        {
+          "display_url": "pic.x.com/M27EUoL8jI",
+          "end": 45,
+          "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/7",
+          "media_key": "3_2121219281375604736",
+          "start": 22,
+          "url": "https://t.co/M27EUoL8jI"
+        },
+        {
+          "display_url": "pic.x.com/M27EUoL8jI",
+          "end": 45,
+          "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/8",
+          "media_key": "3_2121219281371422720",
+          "start": 22,
+          "url": "https://t.co/M27EUoL8jI"
+        },
+        {
+          "display_url": "pic.x.com/M27EUoL8jI",
+          "end": 45,
+          "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/9",
+          "media_key": "3_2121219281392418817",
+          "start": 22,
+          "url": "https://t.co/M27EUoL8jI"
+        },
+        {
+          "display_url": "pic.x.com/M27EUoL8jI",
+          "end": 45,
+          "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/10",
+          "media_key": "3_2121219281417650176",
+          "start": 22,
+          "url": "https://t.co/M27EUoL8jI"
+        },
+        {
+          "display_url": "pic.x.com/M27EUoL8jI",
+          "end": 45,
+          "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/11",
+          "media_key": "3_2121219281396580352",
+          "start": 22,
+          "url": "https://t.co/M27EUoL8jI"
+        },
+        {
+          "display_url": "pic.x.com/M27EUoL8jI",
+          "end": 45,
+          "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/12",
+          "media_key": "3_2121219282378047488",
+          "start": 22,
+          "url": "https://t.co/M27EUoL8jI"
+        },
+        {
+          "display_url": "pic.x.com/M27EUoL8jI",
+          "end": 45,
+          "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/13",
+          "media_key": "3_2121219281396662272",
+          "start": 22,
+          "url": "https://t.co/M27EUoL8jI"
+        },
+        {
+          "display_url": "pic.x.com/M27EUoL8jI",
+          "end": 45,
+          "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/14",
+          "media_key": "3_2121219281396613120",
+          "start": 22,
+          "url": "https://t.co/M27EUoL8jI"
+        },
+        {
+          "display_url": "pic.x.com/M27EUoL8jI",
+          "end": 45,
+          "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/15",
+          "media_key": "3_2121219281396617216",
+          "start": 22,
+          "url": "https://t.co/M27EUoL8jI"
+        },
+        {
+          "display_url": "pic.x.com/M27EUoL8jI",
+          "end": 45,
+          "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/16",
+          "media_key": "3_2121219281379880960",
+          "start": 22,
+          "url": "https://t.co/M27EUoL8jI"
+        },
+        {
+          "display_url": "pic.x.com/M27EUoL8jI",
+          "end": 45,
+          "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/17",
+          "media_key": "3_2121219281409183744",
+          "start": 22,
+          "url": "https://t.co/M27EUoL8jI"
+        },
+        {
+          "display_url": "pic.x.com/M27EUoL8jI",
+          "end": 45,
+          "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/18",
+          "media_key": "3_2121219281434394625",
+          "start": 22,
+          "url": "https://t.co/M27EUoL8jI"
+        },
+        {
+          "display_url": "pic.x.com/M27EUoL8jI",
+          "end": 45,
+          "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/19",
+          "media_key": "3_2121219281384054784",
+          "start": 22,
+          "url": "https://t.co/M27EUoL8jI"
+        },
+        {
+          "display_url": "pic.x.com/M27EUoL8jI",
+          "end": 45,
+          "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/20",
+          "media_key": "3_2121219281379868672",
+          "start": 22,
+          "url": "https://t.co/M27EUoL8jI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121667688330342462",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2121219281316954112"
+      },
+      {
+        "media_key": "3_2121219281329504256"
+      },
+      {
+        "media_key": "3_2121219281392484353"
+      },
+      {
+        "media_key": "3_2121219281388216320"
+      },
+      {
+        "media_key": "3_2121219281392402432"
+      },
+      {
+        "media_key": "3_2121219281396674560"
+      },
+      {
+        "media_key": "3_2121219281375604736"
+      },
+      {
+        "media_key": "3_2121219281371422720"
+      },
+      {
+        "media_key": "3_2121219281392418817"
+      },
+      {
+        "media_key": "3_2121219281417650176"
+      },
+      {
+        "media_key": "3_2121219281396580352"
+      },
+      {
+        "media_key": "3_2121219282378047488"
+      },
+      {
+        "media_key": "3_2121219281396662272"
+      },
+      {
+        "media_key": "3_2121219281396613120"
+      },
+      {
+        "media_key": "3_2121219281396617216"
+      },
+      {
+        "media_key": "3_2121219281379880960"
+      },
+      {
+        "media_key": "3_2121219281409183744"
+      },
+      {
+        "media_key": "3_2121219281434394625"
+      },
+      {
+        "media_key": "3_2121219281384054784"
+      },
+      {
+        "media_key": "3_2121219281379868672"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3253
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121219294512210296",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sube_ill: ボカロ20曲🎶 https://t.co/M27EUoL8jI"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2121219281316954112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAVspmbQAAxKPM.jpg",
+        "width": 1088
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121219281329504256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAVsppawAAjUul.jpg",
+        "width": 993
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121219281392484353",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAVsp4bwAEAzJD.jpg",
+        "width": 971
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121219281388216320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAVsp3aoAAPl2P.jpg",
+        "width": 1023
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121219281392402432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAVsp4agAAx8F3.jpg",
+        "width": 1019
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121219281396674560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAVsp5bsAACFxk.jpg",
+        "width": 1013
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121219281375604736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAVsp0aMAAXy8K.jpg",
+        "width": 1099
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121219281371422720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAVspzaYAATzjY.jpg",
+        "width": 1211
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121219281392418817",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAVsp4awAEi5_c.jpg",
+        "width": 1196
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121219281417650176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAVsp-bwAAMZRt.jpg",
+        "width": 1132
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121219281396580352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAVsp5aQAA7_m6.jpg",
+        "width": 993
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121219282378047488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAVstjaQAAE_ur.jpg",
+        "width": 1228
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121219281396662272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAVsp5bgAArHha.jpg",
+        "width": 1184
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121219281396613120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAVsp5awAAwqb7.jpg",
+        "width": 1448
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121219281396617216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAVsp5a0AAUmGo.jpg",
+        "width": 1225
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121219281379880960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAVsp1bcAA1wYV.jpg",
+        "width": 845
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121219281409183744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAVsp8akAA-sUW.jpg",
+        "width": 1182
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121219281434394625",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAVsqCbQAEK4_W.jpg",
+        "width": 1152
+      },
+      {
+        "height": 1240,
+        "media_key": "3_2121219281384054784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAVsp2bIAA5l4A.jpg",
+        "width": 556
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121219281379868672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAVsp1bQAAQwnT.jpg",
+        "width": 1166
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121219281316954112",
+            "3_2121219281329504256",
+            "3_2121219281392484353",
+            "3_2121219281388216320",
+            "3_2121219281392402432",
+            "3_2121219281396674560",
+            "3_2121219281375604736",
+            "3_2121219281371422720",
+            "3_2121219281392418817",
+            "3_2121219281417650176",
+            "3_2121219281396580352",
+            "3_2121219282378047488",
+            "3_2121219281396662272",
+            "3_2121219281396613120",
+            "3_2121219281396617216",
+            "3_2121219281379880960",
+            "3_2121219281409183744",
+            "3_2121219281434394625",
+            "3_2121219281384054784",
+            "3_2121219281379868672"
+          ],
+          "media_source_tweet_id": [
+            "2121219294512210296",
+            "2121219294512210296",
+            "2121219294512210296",
+            "2121219294512210296",
+            "2121219294512210296",
+            "2121219294512210296",
+            "2121219294512210296",
+            "2121219294512210296",
+            "2121219294512210296",
+            "2121219294512210296",
+            "2121219294512210296",
+            "2121219294512210296",
+            "2121219294512210296",
+            "2121219294512210296",
+            "2121219294512210296",
+            "2121219294512210296",
+            "2121219294512210296",
+            "2121219294512210296",
+            "2121219294512210296",
+            "2121219294512210296"
+          ]
+        },
+        "author_id": "1570856490654904320",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1247236287485997056",
+              "name": "Vocaloid"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "description": "Anime/Game ",
+              "id": "1138508942156345344",
+              "name": "Anime & game music"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Anime/Game ",
+              "id": "1138508942156345344",
+              "name": "Anime & game music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1247236287485997056",
+              "name": "Vocaloid"
+            }
+          }
+        ],
+        "conversation_id": "2121667688330342462",
+        "created_at": "2026-11-14T18:12:50.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T19:12:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121667688330342462"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1509674004806012928",
+              "start": 3,
+              "username": "sube_ill"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 45,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/1",
+              "media_key": "3_2121219281316954112",
+              "start": 22,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 45,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/2",
+              "media_key": "3_2121219281329504256",
+              "start": 22,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 45,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/3",
+              "media_key": "3_2121219281392484353",
+              "start": 22,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 45,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/4",
+              "media_key": "3_2121219281388216320",
+              "start": 22,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 45,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/5",
+              "media_key": "3_2121219281392402432",
+              "start": 22,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 45,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/6",
+              "media_key": "3_2121219281396674560",
+              "start": 22,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 45,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/7",
+              "media_key": "3_2121219281375604736",
+              "start": 22,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 45,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/8",
+              "media_key": "3_2121219281371422720",
+              "start": 22,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 45,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/9",
+              "media_key": "3_2121219281392418817",
+              "start": 22,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 45,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/10",
+              "media_key": "3_2121219281417650176",
+              "start": 22,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 45,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/11",
+              "media_key": "3_2121219281396580352",
+              "start": 22,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 45,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/12",
+              "media_key": "3_2121219282378047488",
+              "start": 22,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 45,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/13",
+              "media_key": "3_2121219281396662272",
+              "start": 22,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 45,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/14",
+              "media_key": "3_2121219281396613120",
+              "start": 22,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 45,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/15",
+              "media_key": "3_2121219281396617216",
+              "start": 22,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 45,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/16",
+              "media_key": "3_2121219281379880960",
+              "start": 22,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 45,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/17",
+              "media_key": "3_2121219281409183744",
+              "start": 22,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 45,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/18",
+              "media_key": "3_2121219281434394625",
+              "start": 22,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 45,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/19",
+              "media_key": "3_2121219281384054784",
+              "start": 22,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 45,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/20",
+              "media_key": "3_2121219281379868672",
+              "start": 22,
+              "url": "https://t.co/M27EUoL8jI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121667688330342462",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121219281316954112"
+          },
+          {
+            "media_key": "3_2121219281329504256"
+          },
+          {
+            "media_key": "3_2121219281392484353"
+          },
+          {
+            "media_key": "3_2121219281388216320"
+          },
+          {
+            "media_key": "3_2121219281392402432"
+          },
+          {
+            "media_key": "3_2121219281396674560"
+          },
+          {
+            "media_key": "3_2121219281375604736"
+          },
+          {
+            "media_key": "3_2121219281371422720"
+          },
+          {
+            "media_key": "3_2121219281392418817"
+          },
+          {
+            "media_key": "3_2121219281417650176"
+          },
+          {
+            "media_key": "3_2121219281396580352"
+          },
+          {
+            "media_key": "3_2121219282378047488"
+          },
+          {
+            "media_key": "3_2121219281396662272"
+          },
+          {
+            "media_key": "3_2121219281396613120"
+          },
+          {
+            "media_key": "3_2121219281396617216"
+          },
+          {
+            "media_key": "3_2121219281379880960"
+          },
+          {
+            "media_key": "3_2121219281409183744"
+          },
+          {
+            "media_key": "3_2121219281434394625"
+          },
+          {
+            "media_key": "3_2121219281384054784"
+          },
+          {
+            "media_key": "3_2121219281379868672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3253
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121219294512210296",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sube_ill: ボカロ20曲🎶 https://t.co/M27EUoL8jI"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121219281316954112",
+            "3_2121219281329504256",
+            "3_2121219281392484353",
+            "3_2121219281388216320",
+            "3_2121219281392402432",
+            "3_2121219281396674560",
+            "3_2121219281375604736",
+            "3_2121219281371422720",
+            "3_2121219281392418817",
+            "3_2121219281417650176",
+            "3_2121219281396580352",
+            "3_2121219282378047488",
+            "3_2121219281396662272",
+            "3_2121219281396613120",
+            "3_2121219281396617216",
+            "3_2121219281379880960",
+            "3_2121219281409183744",
+            "3_2121219281434394625",
+            "3_2121219281384054784",
+            "3_2121219281379868672"
+          ]
+        },
+        "author_id": "1509674004806012928",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1247236287485997056",
+              "name": "Vocaloid"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "description": "Anime/Game ",
+              "id": "1138508942156345344",
+              "name": "Anime & game music"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Anime/Game ",
+              "id": "1138508942156345344",
+              "name": "Anime & game music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1247236287485997056",
+              "name": "Vocaloid"
+            }
+          }
+        ],
+        "conversation_id": "2121219294512210296",
+        "created_at": "2026-11-13T12:31:04.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T13:31:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121219294512210296"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 31,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/1",
+              "media_key": "3_2121219281316954112",
+              "start": 8,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 31,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/2",
+              "media_key": "3_2121219281329504256",
+              "start": 8,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 31,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/3",
+              "media_key": "3_2121219281392484353",
+              "start": 8,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 31,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/4",
+              "media_key": "3_2121219281388216320",
+              "start": 8,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 31,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/5",
+              "media_key": "3_2121219281392402432",
+              "start": 8,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 31,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/6",
+              "media_key": "3_2121219281396674560",
+              "start": 8,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 31,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/7",
+              "media_key": "3_2121219281375604736",
+              "start": 8,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 31,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/8",
+              "media_key": "3_2121219281371422720",
+              "start": 8,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 31,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/9",
+              "media_key": "3_2121219281392418817",
+              "start": 8,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 31,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/10",
+              "media_key": "3_2121219281417650176",
+              "start": 8,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 31,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/11",
+              "media_key": "3_2121219281396580352",
+              "start": 8,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 31,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/12",
+              "media_key": "3_2121219282378047488",
+              "start": 8,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 31,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/13",
+              "media_key": "3_2121219281396662272",
+              "start": 8,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 31,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/14",
+              "media_key": "3_2121219281396613120",
+              "start": 8,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 31,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/15",
+              "media_key": "3_2121219281396617216",
+              "start": 8,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 31,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/16",
+              "media_key": "3_2121219281379880960",
+              "start": 8,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 31,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/17",
+              "media_key": "3_2121219281409183744",
+              "start": 8,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 31,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/18",
+              "media_key": "3_2121219281434394625",
+              "start": 8,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 31,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/19",
+              "media_key": "3_2121219281384054784",
+              "start": 8,
+              "url": "https://t.co/M27EUoL8jI"
+            },
+            {
+              "display_url": "pic.x.com/M27EUoL8jI",
+              "end": 31,
+              "expanded_url": "https://x.com/sube_ill/status/2121219294512210296/photo/20",
+              "media_key": "3_2121219281379868672",
+              "start": 8,
+              "url": "https://t.co/M27EUoL8jI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121219294512210296",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121219281316954112"
+          },
+          {
+            "media_key": "3_2121219281329504256"
+          },
+          {
+            "media_key": "3_2121219281392484353"
+          },
+          {
+            "media_key": "3_2121219281388216320"
+          },
+          {
+            "media_key": "3_2121219281392402432"
+          },
+          {
+            "media_key": "3_2121219281396674560"
+          },
+          {
+            "media_key": "3_2121219281375604736"
+          },
+          {
+            "media_key": "3_2121219281371422720"
+          },
+          {
+            "media_key": "3_2121219281392418817"
+          },
+          {
+            "media_key": "3_2121219281417650176"
+          },
+          {
+            "media_key": "3_2121219281396580352"
+          },
+          {
+            "media_key": "3_2121219282378047488"
+          },
+          {
+            "media_key": "3_2121219281396662272"
+          },
+          {
+            "media_key": "3_2121219281396613120"
+          },
+          {
+            "media_key": "3_2121219281396617216"
+          },
+          {
+            "media_key": "3_2121219281379880960"
+          },
+          {
+            "media_key": "3_2121219281409183744"
+          },
+          {
+            "media_key": "3_2121219281434394625"
+          },
+          {
+            "media_key": "3_2121219281384054784"
+          },
+          {
+            "media_key": "3_2121219281379868672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6064,
+          "impression_count": 486385,
+          "like_count": 28860,
+          "quote_count": 116,
+          "reply_count": 35,
+          "retweet_count": 3253
+        },
+        "reply_settings": "everyone",
+        "text": "ボカロ20曲🎶 https://t.co/M27EUoL8jI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-16T19:26:04.000Z",
+        "description": "這裡是黑貓的日記本📓CHINESE TATTOO ARTIST𖤐 為自己寫字的人𖤐 日本語まだまだ勉強中 𖤐 Learning basic English",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/du7lucky?igsh=…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/du7lucky?igsh=MWFrZHhnb2pjMjRq&utm_source=qr",
+                "start": 0,
+                "url": "https://t.co/khAu6pPqpL"
+              }
+            ]
+          }
+        },
+        "id": "1570856490654904320",
+        "is_identity_verified": false,
+        "location": "黒猫様の古城",
+        "most_recent_tweet_id": "2121667688330342462",
+        "name": "尸貓",
+        "pinned_tweet_id": "1762536671650930689",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1570856490654904320/1720794932",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1866845366424903680/KU_TVQzk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9073,
+          "following_count": 289,
+          "like_count": 10141,
+          "listed_count": 21,
+          "media_count": 793,
+          "tweet_count": 2771
+        },
+        "url": "https://t.co/khAu6pPqpL",
+        "username": "4berrycat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-31T23:28:34.000Z",
+        "description": "絵✐☡",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@sube_ill",
+                "end": 23,
+                "expanded_url": "http://youtube.com/@sube_ill",
+                "start": 0,
+                "url": "https://t.co/5SZ4onLb0t"
+              }
+            ]
+          }
+        },
+        "id": "1509674004806012928",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121612902096592977",
+        "name": "辷",
+        "pinned_tweet_id": "2117872131421905398",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1509674004806012928/1726413619",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1775298700417572864/dAqdYfn6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 61057,
+          "following_count": 686,
+          "like_count": 31873,
+          "listed_count": 406,
+          "media_count": 753,
+          "tweet_count": 21802
+        },
+        "url": "https://t.co/5SZ4onLb0t",
+        "username": "sube_ill",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
