@@ -1,0 +1,478 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2132109974998519808"
+      ],
+      "media_source_tweet_id": [
+        "2132110083526131775"
+      ]
+    },
+    "author_id": "1570856490654904320",
+    "conversation_id": "2132310032847093985",
+    "created_at": "2026-12-14T03:01:42.000Z",
+    "display_text_range": [
+      0,
+      88
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T04:01:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132310032847093985"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1825447079436763137",
+          "start": 3,
+          "username": "Liszt639"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/V1rTl6WGw4",
+          "end": 88,
+          "expanded_url": "https://x.com/Liszt639/status/2132110083526131775/photo/1",
+          "media_key": "3_2132109974998519808",
+          "start": 65,
+          "url": "https://t.co/V1rTl6WGw4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132310032847093985",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2132109974998519808"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1412
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132110083526131775",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Liszt639: 我让 GPT-6.3 Astra 想办法毁掉一个年轻人\n\n唯一的要求是，让他始终觉得自己在变优秀…… https://t.co/V1rTl6WGw4"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2772,
+        "media_key": "3_2132109974998519808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZbGudHakAAABdM.jpg",
+        "width": 1280
+      },
+      {
+        "height": 2772,
+        "media_key": "3_2132109985203257344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZbGvDIagAApiZl.jpg",
+        "width": 1280
+      },
+      {
+        "height": 2772,
+        "media_key": "3_2132109994967678977",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZbGvngbwAEU5X1.jpg",
+        "width": 1280
+      },
+      {
+        "height": 2772,
+        "media_key": "3_2132110004476141569",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZbGwK7bYAEsd7Y.jpg",
+        "width": 1280
+      },
+      {
+        "height": 2772,
+        "media_key": "3_2132110014173351936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZbGwvDbEAA-Fd6.jpg",
+        "width": 1280
+      },
+      {
+        "height": 2772,
+        "media_key": "3_2132110023107227648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZbGxQVbMAA1Ryw.jpg",
+        "width": 1280
+      },
+      {
+        "height": 2772,
+        "media_key": "3_2132110032624115713",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZbGxzybYAE0EgG.jpg",
+        "width": 1280
+      },
+      {
+        "height": 2772,
+        "media_key": "3_2132110043441139712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZbGycFaEAAs79U.jpg",
+        "width": 1280
+      },
+      {
+        "height": 2772,
+        "media_key": "3_2132110053373284353",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZbGzBFakAEQkeu.jpg",
+        "width": 1280
+      },
+      {
+        "height": 2772,
+        "media_key": "3_2132110063368372224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZbGzmUbgAAA5dm.jpg",
+        "width": 1280
+      },
+      {
+        "height": 2772,
+        "media_key": "3_2132110073988272128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZbG0N4aUAAV7xf.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132109974998519808"
+          ],
+          "media_source_tweet_id": [
+            "2132110083526131775"
+          ]
+        },
+        "author_id": "1570856490654904320",
+        "conversation_id": "2132310032847093985",
+        "created_at": "2026-12-14T03:01:42.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T04:01:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132310032847093985"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1825447079436763137",
+              "start": 3,
+              "username": "Liszt639"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/V1rTl6WGw4",
+              "end": 88,
+              "expanded_url": "https://x.com/Liszt639/status/2132110083526131775/photo/1",
+              "media_key": "3_2132109974998519808",
+              "start": 65,
+              "url": "https://t.co/V1rTl6WGw4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132310032847093985",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132109974998519808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1412
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132110083526131775",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Liszt639: 我让 GPT-6.3 Astra 想办法毁掉一个年轻人\n\n唯一的要求是，让他始终觉得自己在变优秀…… https://t.co/V1rTl6WGw4"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132109974998519808",
+            "3_2132109985203257344",
+            "3_2132109994967678977",
+            "3_2132110004476141569",
+            "3_2132110014173351936",
+            "3_2132110023107227648",
+            "3_2132110032624115713",
+            "3_2132110043441139712",
+            "3_2132110053373284353",
+            "3_2132110063368372224",
+            "3_2132110073988272128"
+          ]
+        },
+        "author_id": "1825447079436763137",
+        "conversation_id": "2132110083526131775",
+        "created_at": "2026-12-13T13:47:11.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T14:47:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132110083526131775"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/V1rTl6WGw4",
+              "end": 74,
+              "expanded_url": "https://x.com/Liszt639/status/2132110083526131775/photo/1",
+              "media_key": "3_2132109974998519808",
+              "start": 51,
+              "url": "https://t.co/V1rTl6WGw4"
+            },
+            {
+              "display_url": "pic.x.com/V1rTl6WGw4",
+              "end": 74,
+              "expanded_url": "https://x.com/Liszt639/status/2132110083526131775/photo/2",
+              "media_key": "3_2132109985203257344",
+              "start": 51,
+              "url": "https://t.co/V1rTl6WGw4"
+            },
+            {
+              "display_url": "pic.x.com/V1rTl6WGw4",
+              "end": 74,
+              "expanded_url": "https://x.com/Liszt639/status/2132110083526131775/photo/3",
+              "media_key": "3_2132109994967678977",
+              "start": 51,
+              "url": "https://t.co/V1rTl6WGw4"
+            },
+            {
+              "display_url": "pic.x.com/V1rTl6WGw4",
+              "end": 74,
+              "expanded_url": "https://x.com/Liszt639/status/2132110083526131775/photo/4",
+              "media_key": "3_2132110004476141569",
+              "start": 51,
+              "url": "https://t.co/V1rTl6WGw4"
+            },
+            {
+              "display_url": "pic.x.com/V1rTl6WGw4",
+              "end": 74,
+              "expanded_url": "https://x.com/Liszt639/status/2132110083526131775/photo/5",
+              "media_key": "3_2132110014173351936",
+              "start": 51,
+              "url": "https://t.co/V1rTl6WGw4"
+            },
+            {
+              "display_url": "pic.x.com/V1rTl6WGw4",
+              "end": 74,
+              "expanded_url": "https://x.com/Liszt639/status/2132110083526131775/photo/6",
+              "media_key": "3_2132110023107227648",
+              "start": 51,
+              "url": "https://t.co/V1rTl6WGw4"
+            },
+            {
+              "display_url": "pic.x.com/V1rTl6WGw4",
+              "end": 74,
+              "expanded_url": "https://x.com/Liszt639/status/2132110083526131775/photo/7",
+              "media_key": "3_2132110032624115713",
+              "start": 51,
+              "url": "https://t.co/V1rTl6WGw4"
+            },
+            {
+              "display_url": "pic.x.com/V1rTl6WGw4",
+              "end": 74,
+              "expanded_url": "https://x.com/Liszt639/status/2132110083526131775/photo/8",
+              "media_key": "3_2132110043441139712",
+              "start": 51,
+              "url": "https://t.co/V1rTl6WGw4"
+            },
+            {
+              "display_url": "pic.x.com/V1rTl6WGw4",
+              "end": 74,
+              "expanded_url": "https://x.com/Liszt639/status/2132110083526131775/photo/9",
+              "media_key": "3_2132110053373284353",
+              "start": 51,
+              "url": "https://t.co/V1rTl6WGw4"
+            },
+            {
+              "display_url": "pic.x.com/V1rTl6WGw4",
+              "end": 74,
+              "expanded_url": "https://x.com/Liszt639/status/2132110083526131775/photo/10",
+              "media_key": "3_2132110063368372224",
+              "start": 51,
+              "url": "https://t.co/V1rTl6WGw4"
+            },
+            {
+              "display_url": "pic.x.com/V1rTl6WGw4",
+              "end": 74,
+              "expanded_url": "https://x.com/Liszt639/status/2132110083526131775/photo/11",
+              "media_key": "3_2132110073988272128",
+              "start": 51,
+              "url": "https://t.co/V1rTl6WGw4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132110083526131775",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132109974998519808"
+          },
+          {
+            "media_key": "3_2132109985203257344"
+          },
+          {
+            "media_key": "3_2132109994967678977"
+          },
+          {
+            "media_key": "3_2132110004476141569"
+          },
+          {
+            "media_key": "3_2132110014173351936"
+          },
+          {
+            "media_key": "3_2132110023107227648"
+          },
+          {
+            "media_key": "3_2132110032624115713"
+          },
+          {
+            "media_key": "3_2132110043441139712"
+          },
+          {
+            "media_key": "3_2132110053373284353"
+          },
+          {
+            "media_key": "3_2132110063368372224"
+          },
+          {
+            "media_key": "3_2132110073988272128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9652,
+          "impression_count": 1058510,
+          "like_count": 13642,
+          "quote_count": 238,
+          "reply_count": 861,
+          "retweet_count": 1413
+        },
+        "reply_settings": "everyone",
+        "text": "我让 GPT-6.3 Astra 想办法毁掉一个年轻人\n\n唯一的要求是，让他始终觉得自己在变优秀…… https://t.co/V1rTl6WGw4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-16T19:26:04.000Z",
+        "description": "ここは黒猫の日記帳📓TATTOO ARTIST𖤐",
+        "id": "1570856490654904320",
+        "is_identity_verified": false,
+        "location": "黒猫様の古城",
+        "most_recent_tweet_id": "2132310032847093985",
+        "name": "尸貓",
+        "pinned_tweet_id": "1762536671650930689",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1570856490654904320/1720794932",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1866845366424903680/KU_TVQzk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11199,
+          "following_count": 294,
+          "like_count": 10328,
+          "listed_count": 23,
+          "media_count": 819,
+          "tweet_count": 2811
+        },
+        "url": "",
+        "username": "4berrycat",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-19T08:18:12.000Z",
+        "description": "拆解 AI｜追踪动向｜叙事｜研讨｜X\n\n目的が正当であれば、手段は問わない」",
+        "id": "1825447079436763137",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2132268127501381813",
+        "name": "Liszt",
+        "pinned_tweet_id": "2132177729919541583",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1825447079436763137/1796922050",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131071413075447809/uSNqf6FO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3953,
+          "following_count": 3322,
+          "like_count": 8663,
+          "listed_count": 6,
+          "media_count": 242,
+          "tweet_count": 7506
+        },
+        "url": "",
+        "username": "Liszt639",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

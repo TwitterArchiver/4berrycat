@@ -1,0 +1,184 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2127737473296203776"
+      ]
+    },
+    "author_id": "1570856490654904320",
+    "conversation_id": "2127737507634950461",
+    "created_at": "2026-12-01T12:12:07.000Z",
+    "display_text_range": [
+      0,
+      1
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T13:12:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127737507634950461"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/FaFN4crEAx",
+          "end": 25,
+          "expanded_url": "https://x.com/4berrycat/status/2127737507634950461/video/1",
+          "media_key": "13_2127737473296203776",
+          "start": 2,
+          "url": "https://t.co/FaFN4crEAx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127737507634950461",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "13_2127737473296203776"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "👼 https://t.co/FaFN4crEAx"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7243,
+        "height": 1280,
+        "media_key": "13_2127737473296203776",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2127737473296203776/img/OAvmFl1CltYASD2z.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127737473296203776/vid/avc1/320x568/exqdRRBMFkcJmkrs.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127737473296203776/vid/avc1/480x852/zfhg4QlDrDQ5zNrJ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127737473296203776/vid/avc1/720x1280/AKvOyzVOUb1a0AWy.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2127737473296203776/pl/FrUB3zXGfY7QLfRz.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2127737473296203776"
+          ]
+        },
+        "author_id": "1570856490654904320",
+        "conversation_id": "2127737507634950461",
+        "created_at": "2026-12-01T12:12:07.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T13:12:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127737507634950461"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FaFN4crEAx",
+              "end": 25,
+              "expanded_url": "https://x.com/4berrycat/status/2127737507634950461/video/1",
+              "media_key": "13_2127737473296203776",
+              "start": 2,
+              "url": "https://t.co/FaFN4crEAx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127737507634950461",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2127737473296203776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "👼 https://t.co/FaFN4crEAx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-16T19:26:04.000Z",
+        "description": "ここは黒猫の日記帳📓TATTOO ARTIST𖤐",
+        "id": "1570856490654904320",
+        "is_identity_verified": false,
+        "location": "黒猫様の古城",
+        "most_recent_tweet_id": "2127737507634950461",
+        "name": "尸貓",
+        "pinned_tweet_id": "1762536671650930689",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1570856490654904320/1720794932",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1866845366424903680/KU_TVQzk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9979,
+          "following_count": 290,
+          "like_count": 10252,
+          "listed_count": 20,
+          "media_count": 810,
+          "tweet_count": 2795
+        },
+        "url": "",
+        "username": "4berrycat",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
